@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orbit Tools</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark"><span></span></span>
+        <span>ORBIT</span>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="active" href="#">Community</a>
+        <a href="#">Dashboard</a>
+        <a href="#">Security</a>
+        <a href="#">Billing</a>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-button" aria-label="Notifications">
+          <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg>
+          <span class="notification-dot"></span>
+        </button>
+        <button class="avatar" aria-label="User menu">AS</button>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="summary-grid">
+        <div class="panel search-panel">
+          <div class="panel-heading">
+            <div>
+              <span class="eyebrow">Workspace</span>
+              <h1>ahmed saideito</h1>
+            </div>
+            <span class="count">20 / 20</span>
+          </div>
+          <p class="muted">Pick a tool below, press Enter, or search.</p>
+          <label class="search-box">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>
+            <input id="toolSearch" type="search" placeholder="Search tools (card, link, image, keyword)" />
+            <kbd>ctrl k</kbd>
+          </label>
+        </div>
+
+        <aside class="panel account-panel">
+          <div class="account-top">
+            <div>
+              <span class="eyebrow">Account</span>
+              <strong>@ahmedo</strong>
+            </div>
+            <span class="status">Free</span>
+          </div>
+          <div class="meter-row">
+            <span>Points</span>
+            <b>20 / 20</b>
+          </div>
+          <div class="meter"><span style="width:100%"></span></div>
+          <div class="meter-row">
+            <span>Credits</span>
+            <b>204 left</b>
+          </div>
+          <div class="meter"><span style="width:68%"></span></div>
+          <div class="account-meta">
+            <div><span>Company</span><b>North Studio</b></div>
+            <div><span>Region</span><b>Auto</b></div>
+            <div><span>Plan</span><b>Free</b></div>
+          </div>
+          <button class="settings-button">Account settings</button>
+        </aside>
+      </section>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-filter="all">All <span>20</span></button>
+        <button class="tab" data-filter="billing">Billing</button>
+        <button class="tab" data-filter="business">Business</button>
+        <button class="tab" data-filter="pages">Pages &amp; activity</button>
+        <button class="tab" data-filter="design">Design</button>
+      </div>
+
+      <section class="tool-grid" id="toolGrid"></section>
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
